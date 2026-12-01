@@ -1,0 +1,6 @@
+{
+  "name": "3D 螺丝大师",
+  "description": "3D 空间拆解益智游戏：自由旋转多层精密模型，按色收集螺丝、拆解挡板并完成全部关卡。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

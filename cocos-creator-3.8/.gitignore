@@ -1,0 +1,14 @@
+# Cocos Creator 3.8 generated directories
+library/
+local/
+temp/
+build/
+profiles/
+
+# IDE & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+node_modules/
